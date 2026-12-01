@@ -1,3 +1,5 @@
+![description](https://github.com/hfcf76-es-de/splashcreens-es-de/blob/main/popdeck-es.svg)
+
 # Popdeck (https://github.com/hfcf76-es-de), theme for [ES-DE](https://es-de.org/)
 
 The theme consists of a carousel of icons positioned above a bar (containing information about the system or the game), at the bottom of the screen, with a video preview window in the middle. Nothing is positioned in the middle of the screen, so that the background art really stands out.
